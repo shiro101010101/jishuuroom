@@ -1,7 +1,7 @@
 // public/sw.js — アプリとしてインストールするための最小限の Service Worker
 // ・ビルド済みの静的ファイル（/_next/static）はキャッシュして起動を速く
 // ・ページは常にネットから取得（ログイン状態やリアルタイム情報を古くしないため）。オフライン時だけ案内ページを出す
-const CACHE = 'jishuuroom-v1'
+const CACHE = 'jishuuroom-v2' // アイコンを新しくしたので古いキャッシュを捨てる.
 const OFFLINE_URL = '/offline.html'
 
 self.addEventListener('install', event => {

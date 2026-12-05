@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="background" gradientUnits="userSpaceOnUse" cx="256" cy="154" r="1100">
+      <stop offset="0" stop-color="#8ea2ff"/>
+      <stop offset=".55" stop-color="#3c4fb8"/>
+      <stop offset="1" stop-color="#141a3a"/>
+    </radialGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="900" cy="930" r="420">
+      <stop offset="0" stop-color="#f1c38f" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#f1c38f" stop-opacity="0"/>
+    </radialGradient>
+    <path id="mark" fill-rule="evenodd" d="
+      M 328 308 H 452 L 496 220 H 568 L 524 308 H 696 V 804 H 328 Z
+      M 392 372 H 632 V 452 H 392 Z
+      M 392 516 H 632 V 596 H 392 Z
+      M 392 660 H 632 V 740 H 392 Z
+    "/>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <use href="#mark" transform="translate(0 12)" fill="#0b1030" opacity=".25"/>
+  <use href="#mark" fill="#f5f7ff"/>
+</svg>
